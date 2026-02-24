@@ -99,7 +99,7 @@ This project demonstrates data analysis, dashboard design, and business insight 
 
 ---
 
-## 🎯 Project Objective
+## Project Objective
 
 The goal of this project was to:
 - Practice Excel dashboard creation
