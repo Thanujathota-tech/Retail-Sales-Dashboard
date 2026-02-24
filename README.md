@@ -20,5 +20,5 @@ This project analyzes monthly retail sales performance using Excel.
 - Compared brand contribution
 
 ##  Dashboard Preview
-(Add dashboard screenshot here)
+![Dashboard screenshot](https://github.com/Thanujathota-tech/Retail-Sales-Dashboard/blob/main/Retail_Sales_Performance_Analysis/Retail_Sales_Performance_Analysis_Dashboard.png)
 
